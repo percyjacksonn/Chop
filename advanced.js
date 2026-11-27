@@ -1,0 +1,10 @@
+export const AG=[
+["Agents and evaluation","Rollouts, tasks, graders, environments, failure analysis, reward hacking, sparse rewards, partial credit, curriculum, self-play, synthetic tasks","Shows whether a model or agent really works. An agent can look successful while exploiting a weak grader.","Python, basic ML evaluation","aev, insp, evg, harn","Intermediate"],
+["Agent architecture and search","Multi-agent topology, supervisors, islands, swarms, population search, sandboxes, resets, parallel environments, long-horizon credit assignment","How many agents are organised and given compute.","Agents and evals","harn","Advanced"],
+["Post-training and data","SFT, RL, async workers, synthetic data, filtering, deduplication, ranking, data quality","Turns a base model into a useful one.","Transformers, PyTorch","hfpl, modrl, rlm","Advanced"],
+["Pretraining and architecture","Pretraining, dense vs MoE, long context, optimizers, scaling laws, loss spikes, expert collapse","How base models are trained.","Transformers","cs336, dsv3, smol, wandb","Advanced"],
+["Distributed training","Sharding, tensor/pipeline/expert parallelism, checkpointing, communication overhead, AllReduce, all-to-all","Large models need many GPUs.","Pretraining basics","scale, ultra","Advanced"],
+["Inference and serving","Prefill, decode, KV cache, batching, speculative decoding, quantization, routing, autoscaling, placement, load balancing, tail latency, queuing","Where cost and latency come from.","Transformers, systems basics","mb, fw, bb, tg, maep","Advanced"],
+["GPU kernels and performance","CUDA, Triton, kernel time, fusion, tiling, memory bandwidth, tensor cores, occupancy, profiling","GPU speed depends on memory movement.","C/C++ or Python, GPU basics","gm, waf, lk, lgpu, bk, xk","Advanced"],
+["Compilers and hardware","Graph capture, compiler fusion, lowering, codegen, HBM, interconnects, racks, power, cooling, NPUs","Faster kernels can still be slow end to end.","Kernels, systems","ptc, mod, npu, cb, hot","Advanced"]
+];
